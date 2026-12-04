@@ -114,6 +114,22 @@ A ready letter in English and in Hungarian is in [templates/archive_letter.md](t
 | `templates/source_log.csv` | Empty table for writing down your sources. |
 | `templates/archive_letter.md` | Letter to an archive, in English and Hungarian. |
 
+## תקציר בעברית
+
+<div dir="rtl">
+
+מדריך פשוט מאוד למי שמתחיל לחפש שורשים משפחתיים בהונגריה.
+
+1. **כותבים מה שיודעים:** שמות, עיירות ושנים, גם בערך.
+2. **מוצאים את העיירה:** הגבולות השתנו אחרי 1920, ולעיירות רבות יש היום שם אחר במדינה אחרת.
+3. **מנסים איותים אחרים:** התוכנית `name_variants.py` מציעה איותים נוספים לשם.
+4. **מחפשים באתרים החינמיים** שבטבלה למעלה, אדם אחד בכל פעם.
+5. **קוראים את הרשומה:** שם המשפחה בא ראשון, והתאריך נכתב שנה, חודש, יום. התוכנית `read_date.py` קוראת תאריך הונגרי.
+6. **רושמים איפה מצאנו כל פרט**, בטבלה `templates/source_log.csv`.
+7. **פונים לארכיון** בעזרת המכתב המוכן שב-`templates/archive_letter.md`.
+
+</div>
+
 ## Help make it better
 
 Found a mistake, or know a word or a spelling rule that is missing? Open an issue or a pull request.
