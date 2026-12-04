@@ -74,8 +74,18 @@ Good to know: the state started to register births, marriages and deaths on 1 Oc
 
 - **The family name comes first.** "Kovács János" is János from the Kovács family.
 - **A married woman** is often written with her husband's name and "né" at the end. "Kovács Jánosné" means "the wife of János Kovács". Her own name comes after "szül." (born): "Kovács Jánosné szül. Nagy Mária".
-- **Dates** are written year, month, day. "1923. május 14." is 14 May 1923.
+- **Dates** are written year, month, day. "1923. május 14." is 14 May 1923. The month can also be a Roman number: "1923. V. 14.".
 - **Old spelling** uses "cz" where today there is "c". "Miskolcz" is Miskolc.
+
+A second small program reads a Hungarian date for you:
+
+```
+python3 read_date.py "1923. május 14."
+```
+
+```
+14 May 1923
+```
 
 The words you will see most often are in [GLOSSARY.md](GLOSSARY.md).
 
@@ -98,7 +108,8 @@ A ready letter in English and in Hungarian is in [templates/archive_letter.md](t
 | File | What it is |
 | --- | --- |
 | `name_variants.py` | Prints other spellings of a name. |
-| `test_name_variants.py` | Checks that the program works: `python3 -m unittest`. |
+| `read_date.py` | Reads a Hungarian date and prints it in English. |
+| `test_name_variants.py`, `test_read_date.py` | Check that the programs work: `python3 -m unittest`. |
 | `GLOSSARY.md` | Hungarian words from old records, with English meaning. |
 | `templates/source_log.csv` | Empty table for writing down your sources. |
 | `templates/archive_letter.md` | Letter to an archive, in English and Hungarian. |
